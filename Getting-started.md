@@ -6,7 +6,6 @@ title: |
     Bayesian Filtering Library
 ---
 
-\maketitle
 Introduction to BFL
 ===================
 
@@ -56,7 +55,7 @@ BFL's History
 -------------
 
 BFL was born during the PhD research of Klaas Gadeyne (See
-<http://people.mech.kuleuven.be/~kgadeyne/>). Through an analysis of the
+<http://home.scarlet.be/klaas/phd/230905-phd-defense.pdf>). Through an analysis of the
 general Bayesian framework underneath the above mentioned Bayesian
 filters, he designed the state estimation software framework/library
 BFL, containing support for different filters (in particular Sequential
@@ -72,12 +71,7 @@ There are different ways to get some help/support:
 
 -   This tutorial!
 
--   The website <http://www.orocos.org/bfl> with the doxygen
-    documentation of BFL. A symbolic link is included to one of the svn
-    copies so you can even browse the source code.
-
--   Klaas Gadeyne's PhD thesis contains a chapter about BFL's design
-    (again, see the website)
+-   Klaas Gadeyne's PhD thesis <https://lirias.kuleuven.be/handle/1979/138> contains a chapter about BFL's design
 
 -   The mailing list (see
     <http://lists.mech.kuleuven.be/mailman/listinfo/bfl/>) for questions
@@ -89,40 +83,12 @@ Tutorial {#chapt:tutorial}
 How to prepare the tutorial examples
 ------------------------------------
 
-First you get the source of the tutorial examples. To see the source
-code of the examples, you need to get the BFL source:
-
--   You can download the bfl tarball from
-    <http://www.orocos.org/bfl/source>, or
-
--   get BFL from subversion <http://www.orocos.org/bfl/subversion>.
-
-Both cases are explained in more detail in the BFL installation guide on
-<http://www.orocos.org/bfl>. After doing this, you will find the example
-programs in bfl/examples.
+First you get the [source](https://github.com/toeklk/orocos-bayesian-filtering/tree/master/orocos_bfl/examples) of the tutorial examples, for instance by cloning the repository
 
 Now you are already set to start the tutorial. However, if you also want
 to execute the examples, and seen the numerical results yourself, you
-need to choose one of these two options:
-
--   Compile the BFL source as explained in the installation guide, and
-    find the binary examples in bfl/build/examples
-
--   Or you can get the precompiled BFL examples from our aptitude
-    server. Therefore you need to:
-
-    1.  First add the following line to your /etc/apt/sources.list:
-
-              deb http://people.mech.kuleuven.be/~tdelaet/bfl _mydistro_ main
-
-        where *\_mydistro\_* is breezy, dapper, edgy or feisty.
-
-    2.  Then apt-get the packages:
-
-              sudo apt-get update
-              sudo apt-get install orocos-bfl-examples
-
-        Now you find the precompiled BFL examples in /usr/bin/bfl.
+need compile the BFL source as explained in the installation guide, and
+find the binary examples in bfl/build/examples
 
 The general procedure to construct a filter
 -------------------------------------------
@@ -184,10 +150,7 @@ wall. In this example, the mobile robot can only drive forward and
 backwards, and not turn. Using a distance sensor, the mobile robot
 measures its distance to this wall.
 
-\center
-![Mobile robot](mobile_robot_simple.eps){width="12cm"}
-
-[\[fig: mobile\_robot\]]{#fig: mobile_robot label="fig: mobile_robot"}
+![Mobile robot](https://github.com/toeklk/orocos-bayesian-filtering/blob/master/orocos_bfl/docs/mobile_robot_simple.svg)
 
 ### Preparing the .cpp file
 
@@ -462,21 +425,12 @@ information and Figure
 [\[fig: linear\_kalman\_meas\]](#fig: linear_kalman_meas){reference-type="ref"
 reference="fig: linear_kalman_meas"} with measurement information.
 
-\center
 ![Result of estimation without measurement
-information](robot_kalman_nomeas.eps){width="10cm"}
+information](https://github.com/toeklk/orocos-bayesian-filtering/blob/master/orocos_bfl/docs/robot_kalman_nomeas.png)
 
-[\[fig: linear\_kalman\_nomeas\]]{#fig: linear_kalman_nomeas
-label="fig: linear_kalman_nomeas"}
-
-\center
 ![Result of estimation with measurement
-information](robot_kalman_meas.eps){width="10cm"}
+information](https://github.com/toeklk/orocos-bayesian-filtering/blob/master/orocos_bfl/docs/robot_kalman_meas.png)
 
-[\[fig: linear\_kalman\_meas\]]{#fig: linear_kalman_meas
-label="fig: linear_kalman_meas"}
-
-\pagebreak
 An extended Kalman filter with nonlinear system model in only 10 minutes extra
 ------------------------------------------------------------------------------
 
@@ -731,21 +685,12 @@ information and Figure
 [\[fig: nonlinear\_kalman\_meas\]](#fig: nonlinear_kalman_meas){reference-type="ref"
 reference="fig: nonlinear_kalman_meas"} with measurement information.
 
-\center
 ![Result of estimation without measurement
-information](robot_nonlinearkalman_nomeas.eps){width="10cm"}
+information](https://github.com/toeklk/orocos-bayesian-filtering/blob/master/orocos_bfl/docs/robot_nonlinearkalman_nomeas.png)
 
-[\[fig: nonlinear\_kalman\_nomeas\]]{#fig: nonlinear_kalman_nomeas
-label="fig: nonlinear_kalman_nomeas"}
-
-\center
 ![Result of estimation with measurement
-information](robot_nonlinearkalman_meas.eps){width="10cm"}
+information](https://github.com/toeklk/orocos-bayesian-filtering/blob/master/orocos_bfl/docs/robot_nonlinearkalman_meas.png)
 
-[\[fig: nonlinear\_kalman\_meas\]]{#fig: nonlinear_kalman_meas
-label="fig: nonlinear_kalman_meas"}
-
-\pagebreak
 A particle filter with non linear system model and non linear measurement model in only 10 minutes extra
 --------------------------------------------------------------------------------------------------------
 
@@ -1066,7 +1011,6 @@ for the movie without using measurement information and
 <http://people.mech.kuleuven.be/~tdelaet/bfl_vis/meas_bootstrap_10000.avi>
 for the moving with measurement information.
 
-\pagebreak
 Conclusion
 ----------
 
