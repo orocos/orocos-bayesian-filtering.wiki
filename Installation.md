@@ -14,40 +14,9 @@ title: |
     Bayesian Filtering Library
 ---
 
-\maketitle
 Linux installation {#sec:linux}
 ==================
-
-This section contains installation instructions for BFL for Linux. The
-first Section [1.1](#subsec:ubuntu){reference-type="ref"
-reference="subsec:ubuntu"} explains the most easy way to install, which
-is through the use of precompiled Ubuntu/Debian packages. For non
-Ubuntu/Debian users, the next
-Section [1.2](#subsec:source){reference-type="ref"
-reference="subsec:source"} contains the instructions to install BFL from
-source.
-
-Precompiled Ubuntu/Debian packages {#subsec:ubuntu}
-----------------------------------
-
-For Ubuntu and Debian users, the easiest way to install BFL is by using
-our precompiled packages. The BFL package is compiled for the LTI matrix
-library and the LTI random number generator library. The repository also
-includes a precompiled version of the LTI library itself. Using these
-precompiled packages is very simple:
-
-1.  First add the following line to your /etc/apt/sources.list:
-
-          deb http://people.mech.kuleuven.be/~tdelaet/bfl _mydistro_ main
-
-    where *\_mydistro\_* is breezy, dapper, edgy or feisty.
-
-2.  Then apt-get the packages:
-
-          sudo apt-get update
-          sudo apt-get install orocos-bfl
-
-Now all components are installed and you are ready to start using BFL.
+This section contains installation instructions for BFL for Linux.
 
 Installation from source {#subsec:source}
 ------------------------
