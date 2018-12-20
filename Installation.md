@@ -1,20 +1,14 @@
----
-abstract: |
-    This document contains installation instructions for the Bayesian
-    Filtering Library.
-    Section [\[sec:linux\]](#sec:linux){reference-type="ref"
-    reference="sec:linux"} contains installation instructions for Linux,
-    while Section [\[sec:windows\]](#sec:windows){reference-type="ref"
-    reference="sec:windows"} explains installation with Visual Studio for
-    Windows.
-author:
+This document contains installation instructions for the Bayesian
+Filtering Library.
+Section  [\[sec:linux\]](#sec:linux) contains installation instructions for Linux,
+while Section [\[sec:windows\]](#sec:windows) explains installation with Visual Studio for Windows.
+authors:
 - 'Tinne De Laet, Wim Meeussen, Erwin Aertbeliën and Klaas Gadeyne'
-title: |
-    Installation Guide\
+title: Installation Guide\
     Bayesian Filtering Library
 ---
 
-Linux installation {#sec:linux}
+Linux installation <a name="linux"></a>
 ==================
 This section contains installation instructions for BFL for Linux.
 
