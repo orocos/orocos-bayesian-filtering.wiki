@@ -27,7 +27,7 @@ instructions to compile BFL from source. You'll not only need to compile
 BFL, but also a matrix computation library and a random number generator
 library. A few things you need to know before getting started:
 
-1.  BFL is developed and regularly tested for GNU Linux on Debian and
+1.  BFL is developed on Mac OS X and regularly tested for GNU Linux on Debian and 
     Ubuntu. However we've received success reports from other
     distributions and architectures, such as Gentoo, MAC OS X and MS
     Windows.
